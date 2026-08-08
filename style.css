@@ -1,0 +1,65 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial;
+}
+
+body{
+    width:90%;
+    margin:20px;
+}
+
+header{
+    text-align:center;
+    padding:30px;
+}
+
+header span{
+    color:#8aa919;
+}
+
+.container{
+    display:flex;
+    gap:30px;
+}
+
+.left{
+    width:70%;
+}
+
+.left img{
+    width:100%;
+}
+
+.left h2{
+    margin:20px 0;
+}
+
+.right{
+    width:40%;
+}
+
+.card{
+    display:flex;
+    gap:15px;
+    margin-bottom:20px;
+}
+
+.card img{
+    width:x;
+    height:100px;
+    object-fit:cover;
+}
+
+.card h3{
+    font-size:20px;
+}
+
+.card p{
+    color:gray;
+}
+
+.card img {
+    width: 200px;
+}
